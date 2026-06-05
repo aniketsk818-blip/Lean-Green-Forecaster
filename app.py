@@ -257,7 +257,8 @@ if isinstance(data, dict):
     # ==========================================
     # 5. DASHBOARD LAYOUT & GRAPHS
     # ==========================================
-    st.title(f"Operational Baseline vs. Lean Optimization: {selected_proj}")
+    # This line uses replace to strip out the .xlsx for a cleaner executive look
+    st.title(f"Operational Baseline vs. Lean Optimization: {selected_proj.replace('.xlsx', '')}")
 
     col1, col2 = st.columns(2)
     with col1:
